@@ -8,9 +8,9 @@ gemspec
 gem 'rake', '~> 13.4'
 gem 'rspec', '~> 3.13'
 
-gem 'rubocop', '~> 1.92'
+gem 'rubocop', '~> 1.93'
 gem 'rubocop-rake', '~> 0.7.1'
-gem 'rubocop-rspec', '~> 3.10'
+gem 'rubocop-rspec', '~> 3.11'
 
 gem 'simplecov', '~> 1.2.0'
 gem 'simplecov-json', '~> 0.2'
@@ -19,5 +19,5 @@ gem 'danger', '~> 9.6'
 gem 'danger-rubocop', '~> 0.13'
 gem 'danger-simplecov_json', '~> 0.3'
 
-gem 'yard', '~> 0.9.45'
+gem 'yard', '~> 0.9.46'
 gem 'yardstick', '~> 0.9.9'
