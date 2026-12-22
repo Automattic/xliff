@@ -183,7 +183,7 @@ GEM
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
     uri (1.1.2)
-    yard (0.9.46)
+    yard (0.9.47)
     yardstick (0.9.9)
       yard (~> 0.8, >= 0.8.7.2)
 
@@ -210,7 +210,7 @@ DEPENDENCIES
   simplecov (~> 1.2.0)
   simplecov-json (~> 0.2)
   xliff!
-  yard (~> 0.9.46)
+  yard (~> 0.9.47)
   yardstick (~> 0.9.9)
 
 BUNDLED WITH
