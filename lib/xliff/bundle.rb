@@ -13,7 +13,6 @@ module Xliff
     attr_reader :files
 
     # The path on disk that this bundle was read from
-    # @!attribute [rw] path
     # @return [String]
     # @api public
     # @example Retrieve the bundle path
@@ -24,7 +23,6 @@ module Xliff
     #
     # Preserved from the source document when parsing (an absent or blank declaration falls back to the
     # default), and defaulting to the XLIFF 1.2 transitional schema for bundles built from scratch.
-    # @!attribute [rw] schema_location
     # @return [String]
     # @api public
     # @example Retrieve the schema location
